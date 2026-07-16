@@ -1,0 +1,41 @@
+/* Quản lý ẩn/hiện mượt mà các Tab */
+.tab-content {
+    display: none;
+    animation: fadeIn 0.25s ease-in-out;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Hiệu ứng rung nhẹ cho chiếc điện thoại khẩn cấp */
+@keyframes shake {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-8deg); }
+    75% { transform: rotate(8deg); }
+}
+
+.animate-shake {
+    animation: shake 0.5s infinite;
+}
+
+/* Hiệu ứng mượt mà khi đổi tab hoặc hiện Modal */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Thiết lập thanh cuộn nhỏ cho bảng lịch sử trên thiết bị di động */
+.overflow-x-auto::-webkit-scrollbar {
+    height: 4px;
+}
+.overflow-x-auto::-webkit-scrollbar-thumb {
+    background-color: #4b5563;
+    border-radius: 9999px;
+}
